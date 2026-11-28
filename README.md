@@ -1,3 +1,24 @@
+
+<h1 align="center">🎮 ВЫБЕРИТЕ СБОРКУ ПОД ПРОШИВКУ PS5</h1>
+
+## 🟢 PS5 12.xx — CALLiONE 1.1.3 рекомендуется
+
+| Прошивка PS5 | Версия CALLiONE | Назначение | Встроенный kstuff |
+| --- | --- | --- | --- |
+| **12.xx** | **[1.1.3](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v1.1.3)** | **Рекомендуемая версия** | 1.15-12.60-dr-stable-mod-by-mrk |
+| **12.xx** | [1.1.2](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v1.1.2) | Альтернативная версия | 1.15-dr-test4 |
+| **12.xx** | [1.1.1](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v1.1.1) | Предыдущая сборка | 1.15-dr-test4 |
+
+## 🔵 PS5 13.xx — CALLiONE 1.1 (тег 1.0)
+
+**[Скачать сборку для 13.xx](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/1.0)** · kstuff **1.15-dr-test3-stable** · файл **CALLiONE-1.1-test.elf**.
+
+Выбор сборок указан по рекомендации владельца проекта. Перед сменой сборки полностью перезагрузите PS5.
+
+**Firmware selection, as recommended by the project owner** — **12.xx** uses **1.1.3** (recommended), **1.1.2** (alternative) or **1.1.1** (previous). **13.xx** uses **1.1, tag 1.0**, with kstuff **1.15-dr-test3-stable**.
+
+---
+
 <p align="center"><img src="assets/callione-banner-v2.png" alt="CALLiONE — Play no limit. Illustrated artwork with Kolyvan and a PS5." width="100%"></p>
 
 <h1 align="center">🎮 CALLiONE</h1>
