@@ -10,7 +10,7 @@
   const json = value => new Response(JSON.stringify(value), { headers: { 'Content-Type': 'application/json' } });
   const log = message => state.log.push('[DEMO] ' + message);
   const rejected = () => new Response('Action unavailable in the public demo.', { status: 409 });
-  state.version = '1.1 Demo';
+  state.version = '2.0 Demo';
   state.services.detail = 'Demo services · no PS5 connected';
 
   window.fetch = async (input, options = {}) => {
