@@ -1,21 +1,12 @@
+<h1 align="center">🎮 CALLiONE 2.0</h1>
 
-<h1 align="center">🎮 ВЫБЕРИТЕ СБОРКУ ПОД ПРОШИВКУ PS5</h1>
+**Единая панель для PS5 с jailbreak · прошивки 1.00–13.60**
 
-## 🟢 PS5 12.xx — CALLiONE 1.1.3 рекомендуется
+⚙️ Встроен **Kstuff NG 1.00**. ✅ Проверено тестером **[ImN3k1t](https://github.com/ImN3k1t)**, по сообщению владельца проекта.
 
-| Прошивка PS5 | Версия CALLiONE | Назначение | Встроенный kstuff |
-| --- | --- | --- | --- |
-| **12.xx** | **[1.1.3](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v1.1.3)** | **Рекомендуемая версия** | 1.15-12.60-dr-stable-mod-by-mrk |
-| **12.xx** | [1.1.2](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v1.1.2) | Альтернативная версия | 1.15-dr-test4 |
-| **12.xx** | [1.1.1](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v1.1.1) | Предыдущая сборка | 1.15-dr-test4 |
+**[📥 Скачать CALLiONE 2.0](https://github.com/grimmtroll2285-dot/CALLiONE/releases/download/v2.0/CALLiONE-2.0.elf)** · [Описание релиза и исходники](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0)
 
-## 🔵 PS5 13.xx — CALLiONE 1.1 (тег 1.0)
-
-**[Скачать сборку для 13.xx](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/1.0)** · kstuff **1.15-dr-test3-stable** · файл **CALLiONE-1.1-test.elf**.
-
-Выбор сборок указан по рекомендации владельца проекта. Перед сменой сборки полностью перезагрузите PS5.
-
-**Firmware selection, as recommended by the project owner** — **12.xx** uses **1.1.3** (recommended), **1.1.2** (alternative) or **1.1.1** (previous). **13.xx** uses **1.1, tag 1.0**, with kstuff **1.15-dr-test3-stable**.
+**One dashboard for jailbroken PS5 consoles · firmware 1.00–13.60.** Bundles Kstuff NG 1.00. Verified by ImN3k1t, as reported by the project owner.
 
 ---
 
@@ -48,17 +39,17 @@ Thank you for supporting the project!
 </td></tr>
 </table>
 
-[📥 Download CALLiONE 1.1.3](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v1.1.3) · [Try the web demo](https://grimmtroll2285-dot.github.io/CALLiONE/) · [Русский](#callione-ru)
+[📥 Download CALLiONE 2.0](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0) · [Try the web demo](https://grimmtroll2285-dot.github.io/CALLiONE/) · [Русский](#callione-ru)
 
-### 🆕 CALLiONE 1.1.3
+### 🆕 CALLiONE 2.0
 
-⚙️ Bundled kstuff is now **1.15-12.60-dr-stable-mod-by-mrk**. Modification credited to **mrk**, as identified in the supplied filename.
+⚙️ Bundles the owner-supplied **Kstuff NG 1.00**. Component information in the API and About page has been updated.
 
-🎮 The project owner reports **flawless operation on firmware 12.xx** following their testing.
+🎮 **Firmware 1.00–13.60 — verified by [ImN3k1t](https://github.com/ImN3k1t), as reported by the project owner.**
 
 🖥️ Includes the compact Add games page, live RU/EN switching, a dedicated Backports icon and sequential PS4 USB mounting while the interface stays open. Close games before mounting. The checkbox resets when the page is reloaded.
 
-📦 The release includes **CALLiONE-1.1.3.elf**, the full source archive, SHA-256 checksum and build verification report. Both ELF stages and the exact embedded kstuff were verified.
+📦 The release includes **CALLiONE-2.0.elf**, the full source archive, SHA-256 checksum and build verification report. Both ELF stages and the exact embedded kstuff were verified.
 
 ### ⚡ What it does
 
@@ -99,7 +90,7 @@ Thank you for supporting the project!
 <details>
 <summary><b>📖 Quick start</b></summary>
 
-1. Fully restart the PS5, run your usual jailbreak and send the CALLiONE-1.1.3.elf through Payload Manager. Do not run separate copies of kstuff, Kraken, ShadowMountPlus or PS4Mount alongside it.
+1. Fully restart the PS5, run your usual jailbreak and send the CALLiONE-2.0.elf through Payload Manager. Do not run separate copies of kstuff, Kraken, ShadowMountPlus or PS4Mount alongside it.
 2. Open the CALLiONE tile or `http://PS5-IP:8098/`.
 3. **Add games → Install to PS5:** select a compatible FPKG on USB or in `/data/pkg-install/`. The system chooses the destination; wait for installation to finish before disconnecting USB.
 4. **Copy to homebrew:** prepares the Kraken library separately from system installation. Its roots are `/data/homebrew/` and `homebrew/` on supported external drives. Images use ShadowMountPlus.
@@ -114,7 +105,7 @@ Thank you for supporting the project!
 <details>
 <summary><b>❤️ Credits & testers</b></summary>
 
-Built on [TITAN](https://github.com/grimmtroll2285-dot/TITAN) and the TITAN CORE foundation by **devchmod**; [Kraken Mount](https://github.com/quer3q/kraken-mount) and [ampr-emu-ng](https://github.com/quer3q/ampr-emu-ng) by **quer3q**; [kstuff](https://github.com/EchoStretch/kstuff-lite), **EchoStretch** and contributors; [ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus) by **drakmor**; [PS4Mount](https://github.com/gasb07/ps4mount) by **gasb07**; community PlayGo work and the [PS5 payload SDK](https://github.com/ps5-payload-dev/sdk).
+Built on [TITAN](https://github.com/grimmtroll2285-dot/TITAN) and the TITAN CORE foundation by **devchmod**; [Kraken Mount](https://github.com/quer3q/kraken-mount) and [ampr-emu-ng](https://github.com/quer3q/ampr-emu-ng) by **quer3q**; [Kstuff NG](https://github.com/EchoStretch/kstuff-ng), **EchoStretch** and contributors; [ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus) by **drakmor**; [PS4Mount](https://github.com/gasb07/ps4mount) by **gasb07**; community PlayGo work and the [PS5 payload SDK](https://github.com/ps5-payload-dev/sdk).
 
 Special thanks to **[ImN3k1t](https://github.com/ImN3k1t)** for testing on real consoles. [Telegram](https://t.me/ImN3k1t) 🤝
 
@@ -126,17 +117,17 @@ Special thanks to **[ImN3k1t](https://github.com/ImN3k1t)** for testing on real 
 <details>
 <summary><b>🇷🇺 Русский — нажмите, чтобы раскрыть</b></summary>
 
-### 🆕 CALLiONE 1.1.3
+### 🆕 CALLiONE 2.0
 
-⚙️ Встроен **kstuff 1.15-12.60-dr-stable-mod-by-mrk**. Модификация — **mrk**, согласно названию предоставленного файла.
+⚙️ Встроен предоставленный владельцем **Kstuff NG 1.00**. Обновлены сведения о компонентах в API и на странице «О программе».
 
-🎮 По результатам тестирования автора проекта, **на прошивках 12.xx работает идеально**.
+🎮 **Прошивки 1.00–13.60 — проверено [ImN3k1t](https://github.com/ImN3k1t), по сообщению владельца проекта.**
 
 🖥️ Компактная страница добавления игр, переключение RU/EN, отдельный значок бэкпортов и последовательное монтирование PS4 USB, пока открыт интерфейс. Перед монтированием закройте игры. При перезагрузке страницы галочка сбрасывается.
 
-📦 В релизе доступны **CALLiONE-1.1.3.elf**, полный архив исходников, контрольная сумма SHA-256 и отчёт о проверке сборки. Проверены оба этапа ELF и точное встраивание нового kstuff.
+📦 В релизе доступны **CALLiONE-2.0.elf**, полный архив исходников, контрольная сумма SHA-256 и отчёт о проверке сборки. Проверены оба этапа ELF и точное встраивание нового kstuff.
 
-[📥 Скачать CALLiONE 1.1.3](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v1.1.3)
+[📥 Скачать CALLiONE 2.0](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0)
 
 ### 🎮 Что такое CALLiONE
 
@@ -161,7 +152,7 @@ Special thanks to **[ImN3k1t](https://github.com/ImN3k1t)** for testing on real 
 
 ### 📖 Быстрый запуск
 
-1. Полностью перезагрузите PS5, выполните привычный jailbreak и запустите CALLiONE-1.1.3.elf через Payload Manager. Не запускайте отдельно kstuff, Kraken, ShadowMountPlus или PS4Mount поверх CALLiONE.
+1. Полностью перезагрузите PS5, выполните привычный jailbreak и запустите CALLiONE-2.0.elf через Payload Manager. Не запускайте отдельно kstuff, Kraken, ShadowMountPlus или PS4Mount поверх CALLiONE.
 2. Откройте плитку CALLiONE или `http://IP-PS5:8098/`.
 3. **Добавить игры → Установить в систему:** выберите совместимый FPKG на USB или в `/data/pkg-install/`. Место выбирает PS5. До завершения установки не отключайте накопитель.
 4. **Скопировать в homebrew** — отдельный от системной установки режим для Kraken. Он использует `/data/homebrew/` и `homebrew/` на поддерживаемых внешних дисках. Образы обслуживает ShadowMountPlus.
@@ -174,5 +165,26 @@ Special thanks to **[ImN3k1t](https://github.com/ImN3k1t)** for testing on real 
 📸 Скриншоты выше — настоящий предпросмотр интерфейса на ПК с демонстрационными данными, без консоли. Баннер — сгенерированная иллюстрация.
 
 ❤️ Спасибо авторам компонентов из блока **Credits & testers**, а также тестерам **[@ImN3k1t](https://t.me/ImN3k1t)** за проверки на настоящих PS5!
+
+</details>
+
+<details>
+<summary><b>📦 Предыдущие сборки 1.x · Previous builds</b></summary>
+
+## 🟢 PS5 12.xx — CALLiONE 1.1.3 рекомендуется
+
+| Прошивка PS5 | Версия CALLiONE | Назначение | Встроенный kstuff |
+| --- | --- | --- | --- |
+| **12.xx** | **[1.1.3](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v1.1.3)** | **Рекомендуемая версия** | 1.15-12.60-dr-stable-mod-by-mrk |
+| **12.xx** | [1.1.2](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v1.1.2) | Альтернативная версия | 1.15-dr-test4 |
+| **12.xx** | [1.1.1](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v1.1.1) | Предыдущая сборка | 1.15-dr-test4 |
+
+## 🔵 PS5 13.xx — CALLiONE 1.1 (тег 1.0)
+
+**[Скачать сборку для 13.xx](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/1.0)** · kstuff **1.15-dr-test3-stable** · файл **CALLiONE-1.1-test.elf**.
+
+Выбор сборок указан по рекомендации владельца проекта. Перед сменой сборки полностью перезагрузите PS5.
+
+**Firmware selection, as recommended by the project owner** — **12.xx** uses **1.1.3** (recommended), **1.1.2** (alternative) or **1.1.1** (previous). **13.xx** uses **1.1, tag 1.0**, with kstuff **1.15-dr-test3-stable**.
 
 </details>
