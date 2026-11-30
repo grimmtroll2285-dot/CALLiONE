@@ -74,16 +74,16 @@ Thank you for supporting the project!
 
 ### 🖥️ Inside CALLiONE
 
-*Actual PC interface previews with demonstration data; no console connected. Banner above is generated artwork.*
+*Screenshots of the CALLiONE 2.0 web demo with demonstration data; no console connected. Banner above is generated artwork.*
 
-![CALLiONE home — English interface preview](assets/home-en.png)
+![CALLiONE 2.0 home — English web demo](https://github.com/user-attachments/assets/5900f95b-2226-49a4-ae2f-4cb1046392bb)
 
 <details>
 <summary><b>📸 More screenshots — Library & Add games</b></summary>
 
-![CALLiONE library — English interface preview](assets/library-en.png)
+![CALLiONE 2.0 library — English web demo](https://github.com/user-attachments/assets/8d3ee68f-aff8-4ae8-a136-c7660c1b6f02)
 
-![CALLiONE Add games — English interface preview](assets/add-games-en.png)
+![CALLiONE 2.0 Add games — English web demo](https://github.com/user-attachments/assets/030a00cb-41ef-4736-930c-16026b36d764)
 
 </details>
 
@@ -162,7 +162,7 @@ Special thanks to **[ImN3k1t](https://github.com/ImN3k1t)** for testing on real 
 
 🩺 **При ошибке:** версия сборки и прошивки, Title ID/версия игры, формат, внутренний диск или USB, действия перед сбоем, фото и `/data/callione/callione.log`. Тестеры сообщают, что основные функции работают на их консолях. Это не гарантирует совместимость каждой игры и каждой прошивки.
 
-📸 Скриншоты выше — настоящий предпросмотр интерфейса на ПК с демонстрационными данными, без консоли. Баннер — сгенерированная иллюстрация.
+📸 Скриншоты выше — веб-демо CALLiONE 2.0 с демонстрационными данными, без подключения к консоли. Баннер — сгенерированная иллюстрация.
 
 ❤️ Спасибо авторам компонентов из блока **Credits & testers**, а также тестерам **[@ImN3k1t](https://t.me/ImN3k1t)** за проверки на настоящих PS5!
 
