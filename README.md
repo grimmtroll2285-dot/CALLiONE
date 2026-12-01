@@ -1,12 +1,14 @@
-<h1 align="center">🎮 CALLiONE 2.0</h1>
+<h1 align="center">🎮 CALLiONE 2.0.1 · Kstuff NG 1.01</h1>
 
-**Единая панель для PS5 с jailbreak · прошивки 1.00–13.60**
+**PS5 с jailbreak · Kstuff NG 1.01 Beta заявляет поддержку прошивок 1.00–13.60**
 
-⚙️ Встроен **Kstuff NG 1.00**. ✅ Проверено тестером **[ImN3k1t](https://github.com/ImN3k1t)**, по сообщению владельца проекта.
+[📥 Скачать CALLiONE 2.0.1](https://github.com/grimmtroll2285-dot/CALLiONE/releases/download/v2.0.1/CALLiONE-2.0.1.elf) · [Релиз, исходники и отчёт](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.1)
 
-**[📥 Скачать CALLiONE 2.0](https://github.com/grimmtroll2285-dot/CALLiONE/releases/download/v2.0/CALLiONE-2.0.elf)** · [Описание релиза и исходники](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0)
+Встроен официальный **Kstuff NG 1.01 Beta**. По описанию разработчиков улучшены установка FPKG и повторные попытки на 12.xx, оптимизирована обработка PFS, HMAC и SELF. [Изменения kstuff](https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.01)
 
-**One dashboard for jailbroken PS5 consoles · firmware 1.00–13.60.** Bundles Kstuff NG 1.00. Verified by ImN3k1t, as reported by the project owner.
+Оба этапа CALLiONE собраны, встраивание компонентов проверено. Проверка 2.0.1 на консоли ещё предстоит. Ограничения Windows-тестов описаны в отчёте сборки.
+
+**Official Kstuff NG 1.01 Beta bundled. Upstream firmware support is 1.00–13.60. Both ELF stages and embedded components were verified. This CALLiONE update has not been hardware-tested.**
 
 ---
 
@@ -39,9 +41,9 @@ Thank you for supporting the project!
 </td></tr>
 </table>
 
-[📥 Download CALLiONE 2.0](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0) · [Try the web demo](https://grimmtroll2285-dot.github.io/CALLiONE/) · [Русский](#callione-ru)
+[📥 Download CALLiONE 2.0.1](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.1) · [Try the web demo](https://grimmtroll2285-dot.github.io/CALLiONE/) · [Русский](#callione-ru)
 
-### 🆕 CALLiONE 2.0
+### CALLiONE 2.0 — previous release / предыдущий релиз
 
 ⚙️ Bundles the owner-supplied **Kstuff NG 1.00**. Component information in the API and About page has been updated.
 
@@ -117,7 +119,7 @@ Special thanks to **[ImN3k1t](https://github.com/ImN3k1t)** for testing on real 
 <details>
 <summary><b>🇷🇺 Русский — нажмите, чтобы раскрыть</b></summary>
 
-### 🆕 CALLiONE 2.0
+### CALLiONE 2.0 — previous release / предыдущий релиз
 
 ⚙️ Встроен предоставленный владельцем **Kstuff NG 1.00**. Обновлены сведения о компонентах в API и на странице «О программе».
 
