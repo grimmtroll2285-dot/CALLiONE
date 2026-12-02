@@ -10,6 +10,14 @@
 
 **Official Kstuff NG 1.02 bundled. Upstream declares firmware 1.00–13.60 support, fixes the SELF launching regression from 1.01 and adds Devkit/Testkit support. This CALLiONE update has not been hardware-tested.**
 
+## 🔄 Обновления внутри CALLiONE
+
+**Все семь сборок в Releases пересобраны 3 декабря 2026 года с механизмом обновлений (`+updates.1`).** Скачайте новый ELF своей версии один раз. При появлении более новой стабильной версии кнопка обновлений пульсирует янтарным цветом, а внутри окна написано, какая версия вышла. Доступны загрузка и установка с проверкой SHA-256; после установки нужна полная перезагрузка PS5 и запуск сохранённого `/data/callione/callione.elf`.
+
+В каждой сборке сохранён её прежний kstuff. Старые установленные ELF автоматически не меняются. Файлы `.original` в релизах — резервные исходные сборки. Новые пересборки на PS5 ещё не проверены; проверки на компьютере описаны в приложенных отчётах. Для 1.1 и 1.1.1 использована общая основа и интерфейс 1.1.2 с точными компонентами исходных ELF: отдельных архивов их исторических исходников не было.
+
+**All seven release builds now include update checks, a pulsing amber update button and a new-version message. Download the rebuilt ELF once. Console acceptance testing is pending.**
+
 ---
 
 <p align="center"><img src="assets/callione-banner-v2.png" alt="CALLiONE — Play no limit. Illustrated artwork with Kolyvan and a PS5." width="100%"></p>
