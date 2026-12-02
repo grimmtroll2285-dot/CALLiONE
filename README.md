@@ -1,14 +1,14 @@
-<h1 align="center">🎮 CALLiONE 2.0.1 · Kstuff NG 1.01</h1>
+<h1 align="center">🎮 CALLiONE 2.0.2 · Kstuff NG 1.02</h1>
 
-**PS5 с jailbreak · Kstuff NG 1.01 Beta заявляет поддержку прошивок 1.00–13.60**
+**PS5 с jailbreak · для Kstuff NG 1.02 Beta заявлены прошивки 1.00–13.60**
 
-[📥 Скачать CALLiONE 2.0.1](https://github.com/grimmtroll2285-dot/CALLiONE/releases/download/v2.0.1/CALLiONE-2.0.1.elf) · [Релиз, исходники и отчёт](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.1)
+[📥 Скачать CALLiONE 2.0.2](https://github.com/grimmtroll2285-dot/CALLiONE/releases/download/v2.0.2/CALLiONE-2.0.2.elf) · [Релиз, исходники и отчёт](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.2)
 
-Встроен официальный **Kstuff NG 1.01 Beta**. По описанию разработчиков улучшены установка FPKG и повторные попытки на 12.xx, оптимизирована обработка PFS, HMAC и SELF. [Изменения kstuff](https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.01)
+Встроен официальный **Kstuff NG 1.02**. По описанию разработчиков исправлена регрессия запуска SELF из 1.01 и добавлена поддержка Devkit/Testkit. [Изменения kstuff](https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.02)
 
-Оба этапа CALLiONE собраны, встраивание компонентов проверено. Проверка 2.0.1 на консоли ещё предстоит. Ограничения Windows-тестов описаны в отчёте сборки.
+Оба этапа CALLiONE собраны, встраивание компонентов проверено. Проверка 2.0.2 на консоли ещё предстоит. Ограничения Windows-тестов описаны в отчёте сборки.
 
-**Official Kstuff NG 1.01 Beta bundled. Upstream firmware support is 1.00–13.60. Both ELF stages and embedded components were verified. This CALLiONE update has not been hardware-tested.**
+**Official Kstuff NG 1.02 bundled. Upstream declares firmware 1.00–13.60 support, fixes the SELF launching regression from 1.01 and adds Devkit/Testkit support. This CALLiONE update has not been hardware-tested.**
 
 ---
 
@@ -41,7 +41,7 @@ Thank you for supporting the project!
 </td></tr>
 </table>
 
-[📥 Download CALLiONE 2.0.1](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.1) · [Try the web demo](https://grimmtroll2285-dot.github.io/CALLiONE/) · [Русский](#callione-ru)
+[📥 Download CALLiONE 2.0.2](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.2) · [Try the web demo](https://grimmtroll2285-dot.github.io/CALLiONE/) · [Русский](#callione-ru)
 
 ### CALLiONE 2.0 — previous release / предыдущий релиз
 
