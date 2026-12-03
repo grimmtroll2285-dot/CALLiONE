@@ -1,18 +1,16 @@
-<h1 align="center">🎮 CALLiONE 2.0.2 · Kstuff NG 1.02</h1>
+<h1 align="center">🎮 CALLiONE 2.0.3 · Kstuff NG 1.03</h1>
 
-**PS5 с jailbreak · для Kstuff NG 1.02 Beta заявлены прошивки 1.00–13.60**
+[📥 Скачать CALLiONE 2.0.3](https://github.com/grimmtroll2285-dot/CALLiONE/releases/download/v2.0.3/CALLiONE-2.0.3.elf) · [Релиз, исходники и отчёт](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.3)
 
-[📥 Скачать CALLiONE 2.0.2](https://github.com/grimmtroll2285-dot/CALLiONE/releases/download/v2.0.2/CALLiONE-2.0.2.elf) · [Релиз, исходники и отчёт](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.2)
+Встроен предоставленный владельцем проекта **kstuff-ng-1.03.elf**, содержащий строку версии Kstuff NG 1.03. Сохранены обновления, уведомления и пульсирующая янтарная кнопка новой версии. Остальные компоненты — из 2.0.2.
 
-Встроен официальный **Kstuff NG 1.02**. По описанию разработчиков исправлена регрессия запуска SELF из 1.01 и добавлена поддержка Devkit/Testkit. [Изменения kstuff](https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.02)
+**На момент сборки публичный релиз 1.03 у EchoStretch не найден; список исправлений и совместимость именно этого файла независимо не подтверждены.** Проверены оба этапа ELF и точное встраивание компонентов. 14 проверок механизма обновлений и 11 проверок интерфейса прошли. На PS5 новая сборка ещё не проверена. Полностью перезагрузите консоль перед запуском.
 
-Оба этапа CALLiONE собраны, встраивание компонентов проверено. Проверка 2.0.2 на консоли ещё предстоит. Ограничения Windows-тестов описаны в отчёте сборки.
-
-**Official Kstuff NG 1.02 bundled. Upstream declares firmware 1.00–13.60 support, fixes the SELF launching regression from 1.01 and adds Devkit/Testkit support. This CALLiONE update has not been hardware-tested.**
+**Bundles owner-supplied Kstuff NG 1.03 and preserves the updater/notifications. Public upstream provenance, changelog and compatibility of this file are unconfirmed. Console testing is pending.**
 
 ## 🔄 Обновления внутри CALLiONE
 
-**Все семь сборок в Releases пересобраны 3 декабря 2026 года с механизмом обновлений (`+updates.1`).** Скачайте новый ELF своей версии один раз. При появлении более новой стабильной версии кнопка обновлений пульсирует янтарным цветом, а внутри окна написано, какая версия вышла. Доступны загрузка и установка с проверкой SHA-256; после установки нужна полная перезагрузка PS5 и запуск сохранённого `/data/callione/callione.elf`.
+**CALLiONE 2.0.3 включает механизм обновлений. Семь предыдущих сборок пересобраны 3 декабря 2026 года с этим механизмом (`+updates.1`).** Скачайте новый ELF своей версии один раз. При появлении более новой стабильной версии кнопка обновлений пульсирует янтарным цветом, а внутри окна написано, какая версия вышла. Доступны загрузка и установка с проверкой SHA-256; после установки нужна полная перезагрузка PS5 и запуск сохранённого `/data/callione/callione.elf`.
 
 В каждой сборке сохранён её прежний kstuff. Старые установленные ELF автоматически не меняются. Файлы `.original` в релизах — резервные исходные сборки. Новые пересборки на PS5 ещё не проверены; проверки на компьютере описаны в приложенных отчётах. Для 1.1 и 1.1.1 использована общая основа и интерфейс 1.1.2 с точными компонентами исходных ELF: отдельных архивов их исторических исходников не было.
 
@@ -49,7 +47,7 @@ Thank you for supporting the project!
 </td></tr>
 </table>
 
-[📥 Download CALLiONE 2.0.2](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.2) · [Try the web demo](https://grimmtroll2285-dot.github.io/CALLiONE/) · [Русский](#callione-ru)
+[📥 Download CALLiONE 2.0.3](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.3) · [Try the web demo](https://grimmtroll2285-dot.github.io/CALLiONE/) · [Русский](#callione-ru)
 
 ### CALLiONE 2.0 — previous release / предыдущий релиз
 
