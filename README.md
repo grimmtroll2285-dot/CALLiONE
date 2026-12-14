@@ -1,86 +1,79 @@
-<h1 align="center">🎮 CALLiONE 2.0.4 · Kstuff NG 1.04 + AMPR 0.5.2</h1>
-
-[📥 Скачать CALLiONE 2.0.4](https://github.com/grimmtroll2285-dot/CALLiONE/releases/download/v2.0.4/CALLiONE-2.0.4.elf) · [Релиз, исходники и отчёт](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.4)
-
-**PS5 с jailbreak · для Kstuff NG 1.04 Beta разработчиками заявлены прошивки 1.00–13.60.**
-
-Обновлены официальный [Kstuff NG 1.04](https://github.com/EchoStretch/kstuff-ng/releases/tag/v1.04) и [AMPR 0.5.2](https://github.com/quer3q/ampr-emu-ng/releases/tag/v0.5.2). Из [Kraken 0.4.4](https://github.com/quer3q/kraken-mount/releases/tag/v0.4.4) адаптирована повторная попытка неудачной подготовки через 10 минут. CALLiONE остаётся собственной переработанной основой: файловый менеджер, новые правила сканирования и изменения shutdown/rest mode из Kraken 0.4.4 не перенесены. ShadowMountPlus 1.7beta12 и адаптированный PS4Mount 0.8.0 сохранены.
-
-Сохранены обновления и уведомления. Проверены оба этапа ELF и точное встраивание компонентов; прошли 3 проверки повторных попыток, 14 проверок обновлений и 11 проверок интерфейса. **На PS5 эта сборка ещё не проверена.** Полностью перезагрузите консоль перед запуском. FPKG в AMPR остаётся экспериментальным; не используйте режим покоя с активным PS4Mount.
-
-**Official Kstuff NG 1.04 and AMPR 0.5.2 bundled; selective Kraken 0.4.4 retry fix, not a full migration. Console testing pending.**
-
-## 🔄 Обновления внутри CALLiONE
-
-**CALLiONE 2.0.4 включает механизм обновлений. Семь предыдущих сборок пересобраны 3 декабря 2026 года с этим механизмом (`+updates.1`).** Скачайте новый ELF своей версии один раз. При появлении более новой стабильной версии кнопка обновлений пульсирует янтарным цветом, а внутри окна написано, какая версия вышла. Доступны загрузка и установка с проверкой SHA-256; после установки нужна полная перезагрузка PS5 и запуск сохранённого `/data/callione/callione.elf`.
-
-В каждой сборке сохранён её прежний kstuff. Старые установленные ELF автоматически не меняются. Файлы `.original` в релизах — резервные исходные сборки. Новые пересборки на PS5 ещё не проверены; проверки на компьютере описаны в приложенных отчётах. Для 1.1 и 1.1.1 использована общая основа и интерфейс 1.1.2 с точными компонентами исходных ELF: отдельных архивов их исторических исходников не было.
-
-**All seven release builds now include update checks, a pulsing amber update button and a new-version message. Download the rebuilt ELF once. Console acceptance testing is pending.**
-
----
-
-<p align="center"><img src="assets/callione-banner-v2.png" alt="CALLiONE — Play no limit. Illustrated artwork with Kolyvan and a PS5." width="100%"></p>
+<p align="center"><img src="assets/callione-banner-v2.png" alt="CALLiONE — Play no limit" width="100%"></p>
 
 <h1 align="center">🎮 CALLiONE</h1>
 <p align="center"><b>One PS5. One dashboard. Your games.</b><br>PLAY NO LIMIT · by SirenaGoloviy</p>
-<p align="center">✅ Tester-approved · 🌍 English / Русский · 🛠️ Built from TITAN</p>
+<p align="center"><b>v2.0.4 · Tested on PS5 · English / Русский</b></p>
 
-CALLiONE brings system FPKGs, Kraken homebrew and ShadowMount images into one interface for a jailbroken PS5. Each format keeps its own launch path.
+<p align="center">
+<a href="https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.4">📥 Download</a> ·
+<a href="https://grimmtroll2285-dot.github.io/CALLiONE/">🖥️ Web demo</a> ·
+<a href="#callione-ru">🇷🇺 Русская инструкция ↓</a>
+</p>
 
-<table align="center">
-<tr><td align="center">
+CALLiONE brings system FPKGs, Kraken homebrew, ShadowMount images and PS4 USB games into one dashboard for a jailbroken PS5.
 
-### ❤️ Support CALLiONE · Поддержать Колывана
+### ❤️ Support the project
 
-Thank you for supporting the project!  
-Спасибо за поддержку проекта!
+| Creator · SirenaGoloviy | Tester · ImN3k1t |
+| :---: | :---: |
+| [Telegram](https://t.me/wiwiwilka) | [GitHub](https://github.com/ImN3k1t) |
+| `2200 7009 4991 7206` | `2200 0406 4717 8417` |
 
-**Telegram · Сиреноголовый** [@wiwiwilka](https://t.me/wiwiwilka)
+### 🆕 Current release · 2.0.4
 
-**💳 Card · Номер карты**
+- **Kstuff NG 1.04 Beta** brings upstream startup and stability fixes.
+- **AMPR 0.5.2** includes open-file limit and Wolverine save fixes.
+- **Selected Kraken 0.4.4 changes** retry failed game preparation after 10 minutes.
+- **Built-in updates** show an amber button when a newer stable release is available and verify downloads with SHA-256.
 
-<code>2200 7009 4991 7206</code>
+✅ **Tested on PS5.** The project owner confirms that the tested features work. Compatibility depends on firmware, game version and backport. Kstuff NG upstream declares firmware support for **1.00–13.60**.
 
-**💳 Support tester [ImN3k1t](https://github.com/ImN3k1t) · Поддержать тестировщика**
-
-<code>2200 0406 4717 8417</code>
-
-</td></tr>
-</table>
-
-[📥 Download CALLiONE 2.0.4](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.4) · [Try the web demo](https://grimmtroll2285-dot.github.io/CALLiONE/) · [Русский](#callione-ru)
-
-### CALLiONE 2.0 — previous release / предыдущий релиз
-
-⚙️ Bundles the owner-supplied **Kstuff NG 1.00**. Component information in the API and About page has been updated.
-
-🎮 **Firmware 1.00–13.60 — verified by [ImN3k1t](https://github.com/ImN3k1t), as reported by the project owner.**
-
-🖥️ Includes the compact Add games page, live RU/EN switching, a dedicated Backports icon and sequential PS4 USB mounting while the interface stays open. Close games before mounting. The checkbox resets when the page is reloaded.
-
-📦 The release includes **CALLiONE-2.0.elf**, the full source archive, SHA-256 checksum and build verification report. Both ELF stages and the exact embedded kstuff were verified.
+CALLiONE uses an adapted Kraken integration. Its 2.0.4 release includes selected fixes, with ShadowMountPlus 1.7beta12 and adapted PS4Mount 0.8.0. See the [release notes and build report](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.4) for the exact scope.
 
 ### ⚡ What it does
 
-| Your games | How they run |
+| Format | Component |
 | --- | --- |
 | 🎮 System-installed FPKGs | PS5 system + kstuff |
-| 🐙 Compatible PKGs and game folders in `homebrew` | Kraken + AMPR |
+| 🐙 Compatible PKGs and folders in `homebrew` | Kraken + AMPR |
 | 💿 Supported images, including `.exfat` | ShadowMountPlus |
-| 🎮 PS4 games on supported USB storage | PS4Mount with manual mount and unmount |
+| 🎮 PS4 games on supported USB storage | PS4Mount |
 
-📦 System installation and homebrew copying are separate actions. CALLiONE also provides installation progress, storage tools, diagnostic logs and game-specific PlayGo / backport settings.
+Installation progress, storage tools, logs, per-game PlayGo settings and backport management are available in the dashboard. FPKG support in AMPR remains experimental.
 
-**✅ Tester-approved build:** testers report that the included features work as expected on their consoles. Compatibility still depends on the firmware, game version, package and backport. PS4Mount is integrated into this build with manual controls.
+### 📂 Folder guide
 
-### 🆕 What changed in 1.1
+| Purpose | Location |
+| --- | --- |
+| Internal Kraken library | `/data/homebrew/` |
+| External Kraken library | `homebrew/` on the drive |
+| PKGs uploaded by FTP for system installation | `/data/pkg-install/` |
+| Kraken backports | `homebrew/kraken-backports/<TitleID>/` |
+| System FPKG / ShadowMount backports | `homebrew/backports/<TitleID>/` |
 
-- Adapted selected Kraken Mount 0.4.0 fixes for metadata, settings, cache recovery and game startup sound.
-- Moved manual PS4Mount into the main dashboard under **PS4 USB**. Games are mounted only when selected.
-- Updated the CALLiONE avatar. PlayGo selection and separate local backport folders remain available.
+<details>
+<summary><b>📖 Quick start</b></summary>
 
-**Backports:** use `homebrew/kraken-backports/<TitleID>/` for Kraken and `homebrew/backports/<TitleID>/` for system-installed FPKGs and ShadowMount images.
+1. Fully restart the PS5, run your usual jailbreak and send the CALLiONE-2.0.4.elf through Payload Manager. Do not run separate copies of kstuff, Kraken, ShadowMountPlus or PS4Mount alongside it.
+2. Open the CALLiONE tile or `http://PS5-IP:8098/`.
+3. **Add games → Install to PS5:** select a compatible FPKG on USB or in `/data/pkg-install/`. The system chooses the destination; wait for installation to finish before disconnecting USB.
+4. **Copy to homebrew:** prepares the Kraken library separately from system installation. Its roots are `/data/homebrew/` and `homebrew/` on supported external drives. Images use ShadowMountPlus.
+5. **PS4 USB:** start PS4Mount from its page, select a game and press **Mount**. Close the game, then press **Unmount**. Do not use Rest Mode while PS4Mount is active.
+
+**FTP:** upload to `/data/pkg-install/`, which Kraken does not scan. Finish the transfer before installing; `.part` → `.pkg` is an optional way to mark completion.
+
+**Report a problem:** build + firmware, Title ID/version, format, internal/USB drive, steps, photo and `/data/callione/callione.log`. Compatibility may vary by firmware and game build. A backport catalog requires configured compatible sources. Testers report that the included functions work on their consoles; this does not guarantee every game will work.
+
+</details>
+
+
+### 🔄 Updating CALLiONE
+
+Open the update window, select a release and install it. Fully restart the PS5 afterwards and launch `/data/callione/callione.elf`. Older builds without the updater need a manual ELF download once. Assets ending in `.original` are historical backups.
+
+### 🎮 PS4 USB controls
+
+Mount and unmount games from **PS4 USB**. The mount-all checkbox processes games sequentially while the interface stays open and resets on page reload. Close games before mounting or unmounting. **Do not use Rest Mode while PS4Mount is active.**
 
 ### 🖥️ Inside CALLiONE
 
@@ -97,20 +90,6 @@ Thank you for supporting the project!
 
 </details>
 
-<details>
-<summary><b>📖 Quick start</b></summary>
-
-1. Fully restart the PS5, run your usual jailbreak and send the CALLiONE-2.0.elf through Payload Manager. Do not run separate copies of kstuff, Kraken, ShadowMountPlus or PS4Mount alongside it.
-2. Open the CALLiONE tile or `http://PS5-IP:8098/`.
-3. **Add games → Install to PS5:** select a compatible FPKG on USB or in `/data/pkg-install/`. The system chooses the destination; wait for installation to finish before disconnecting USB.
-4. **Copy to homebrew:** prepares the Kraken library separately from system installation. Its roots are `/data/homebrew/` and `homebrew/` on supported external drives. Images use ShadowMountPlus.
-5. **PS4 USB:** start PS4Mount from its page, select a game and press **Mount**. Close the game, then press **Unmount**. Do not use Rest Mode while PS4Mount is active.
-
-**FTP:** upload to `/data/pkg-install/`, which Kraken does not scan. Finish the transfer before installing; `.part` → `.pkg` is an optional way to mark completion.
-
-**Report a problem:** build + firmware, Title ID/version, format, internal/USB drive, steps, photo and `/data/callione/callione.log`. Compatibility may vary by firmware and game build. A backport catalog requires configured compatible sources. Testers report that the included functions work on their consoles; this does not guarantee every game will work.
-
-</details>
 
 <details>
 <summary><b>❤️ Credits & testers</b></summary>
@@ -121,23 +100,34 @@ Special thanks to **[ImN3k1t](https://github.com/ImN3k1t)** for testing on real 
 
 </details>
 
+
+<details>
+<summary><b>📦 Previous releases</b></summary>
+
+[All releases and source archives](https://github.com/grimmtroll2285-dot/CALLiONE/releases)
+
+Historical 1.x choices recommended by the project owner were 1.1.3 for 12.xx, with 1.1.2 and 1.1.1 as alternatives, and 1.1 (tag 1.0) for 13.xx. These are retained for reference. Fully restart before changing builds.
+
+</details>
+
 ---
 
 <a id="callione-ru"></a>
 <details>
-<summary><b>🇷🇺 Русский — нажмите, чтобы раскрыть</b></summary>
+<summary><b>🇷🇺 Русский — описание, установка и папки · нажмите, чтобы раскрыть</b></summary>
 
-### CALLiONE 2.0 — previous release / предыдущий релиз
+### 🆕 Актуальная версия · 2.0.4
 
-⚙️ Встроен предоставленный владельцем **Kstuff NG 1.00**. Обновлены сведения о компонентах в API и на странице «О программе».
+[📥 Скачать ELF, исходники и отчёт](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.4)
 
-🎮 **Прошивки 1.00–13.60 — проверено [ImN3k1t](https://github.com/ImN3k1t), по сообщению владельца проекта.**
+- **Kstuff NG 1.04 Beta** — исправления запуска и стабильности.
+- **AMPR 0.5.2** — исправления лимита открытых файлов и сохранений Wolverine.
+- **Отдельные исправления Kraken 0.4.4** — повтор неудачной подготовки игры через 10 минут.
+- **Обновления внутри интерфейса** — янтарная кнопка новой версии и проверка скачивания по SHA-256.
 
-🖥️ Компактная страница добавления игр, переключение RU/EN, отдельный значок бэкпортов и последовательное монтирование PS4 USB, пока открыт интерфейс. Перед монтированием закройте игры. При перезагрузке страницы галочка сбрасывается.
+✅ **Проверено на PS5.** По подтверждению владельца проекта, проверенные функции работают. Совместимость зависит от прошивки, версии игры и бэкпорта. Авторы Kstuff NG заявляют поддержку **1.00–13.60**.
 
-📦 В релизе доступны **CALLiONE-2.0.elf**, полный архив исходников, контрольная сумма SHA-256 и отчёт о проверке сборки. Проверены оба этапа ELF и точное встраивание нового kstuff.
-
-[📥 Скачать CALLiONE 2.0](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0)
+В сборке используются адаптированный Kraken, ShadowMountPlus 1.7beta12 и адаптированный PS4Mount 0.8.0. Поддержка FPKG в AMPR остаётся экспериментальной.
 
 ### 🎮 Что такое CALLiONE
 
@@ -152,17 +142,11 @@ Special thanks to **[ImN3k1t](https://github.com/ImN3k1t)** for testing on real 
 
 [Открыть интерактивное демо](https://grimmtroll2285-dot.github.io/CALLiONE/) · работает в браузере без подключения к PS5.
 
-### 🆕 Что изменилось в 1.1
-
-- Перенесены отдельные исправления Kraken Mount 0.4.0 для метаданных, настроек, восстановления кеша и звука запуска.
-- PS4Mount теперь в основном интерфейсе, во вкладке **PS4 USB**. Игры монтируются вручную.
-- Обновлена аватарка. Выбор PlayGo по играм и отдельные папки для бэкпортов сохранены.
-
 **Бэкпорты:** `homebrew/kraken-backports/<TitleID>/` для Kraken и `homebrew/backports/<TitleID>/` для системных FPKG и образов ShadowMount.
 
 ### 📖 Быстрый запуск
 
-1. Полностью перезагрузите PS5, выполните привычный jailbreak и запустите CALLiONE-2.0.elf через Payload Manager. Не запускайте отдельно kstuff, Kraken, ShadowMountPlus или PS4Mount поверх CALLiONE.
+1. Полностью перезагрузите PS5, выполните привычный jailbreak и запустите CALLiONE-2.0.4.elf через Payload Manager. Не запускайте отдельно kstuff, Kraken, ShadowMountPlus или PS4Mount поверх CALLiONE.
 2. Откройте плитку CALLiONE или `http://IP-PS5:8098/`.
 3. **Добавить игры → Установить в систему:** выберите совместимый FPKG на USB или в `/data/pkg-install/`. Место выбирает PS5. До завершения установки не отключайте накопитель.
 4. **Скопировать в homebrew** — отдельный от системной установки режим для Kraken. Он использует `/data/homebrew/` и `homebrew/` на поддерживаемых внешних дисках. Образы обслуживает ShadowMountPlus.
@@ -176,25 +160,21 @@ Special thanks to **[ImN3k1t](https://github.com/ImN3k1t)** for testing on real 
 
 ❤️ Спасибо авторам компонентов из блока **Credits & testers**, а также тестерам **[@ImN3k1t](https://t.me/ImN3k1t)** за проверки на настоящих PS5!
 
-</details>
 
-<details>
-<summary><b>📦 Предыдущие сборки 1.x · Previous builds</b></summary>
+### 🔄 Как обновиться
 
-## 🟢 PS5 12.xx — CALLiONE 1.1.3 рекомендуется
+Откройте окно обновлений, выберите версию и установите её. Затем полностью перезагрузите PS5 и запустите `/data/callione/callione.elf`. Для старой сборки без обновлятора один раз скачайте новый ELF вручную. Файлы `.original` в релизах — резервные старые сборки.
 
-| Прошивка PS5 | Версия CALLiONE | Назначение | Встроенный kstuff |
-| --- | --- | --- | --- |
-| **12.xx** | **[1.1.3](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v1.1.3)** | **Рекомендуемая версия** | 1.15-12.60-dr-stable-mod-by-mrk |
-| **12.xx** | [1.1.2](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v1.1.2) | Альтернативная версия | 1.15-dr-test4 |
-| **12.xx** | [1.1.1](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v1.1.1) | Предыдущая сборка | 1.15-dr-test4 |
+### 🎮 Монтирование всех PS4-игр
 
-## 🔵 PS5 13.xx — CALLiONE 1.1 (тег 1.0)
+Галочка во вкладке **PS4 USB** монтирует игры по очереди, пока интерфейс открыт. После перезагрузки страницы галочка сбрасывается. Перед монтированием и размонтированием закройте игры. **Не используйте режим покоя при активном PS4Mount.**
 
-**[Скачать сборку для 13.xx](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/1.0)** · kstuff **1.15-dr-test3-stable** · файл **CALLiONE-1.1-test.elf**.
+### ❤️ Поддержать проект
 
-Выбор сборок указан по рекомендации владельца проекта. Перед сменой сборки полностью перезагрузите PS5.
+Автор — [Сиреноголовый](https://t.me/wiwiwilka), карта `2200 7009 4991 7206`.
 
-**Firmware selection, as recommended by the project owner** — **12.xx** uses **1.1.3** (recommended), **1.1.2** (alternative) or **1.1.1** (previous). **13.xx** uses **1.1, tag 1.0**, with kstuff **1.15-dr-test3-stable**.
+Тестировщик — [ImN3k1t](https://github.com/ImN3k1t), карта `2200 0406 4717 8417`.
+
+Спасибо за поддержку и проверки на настоящих PS5!
 
 </details>
