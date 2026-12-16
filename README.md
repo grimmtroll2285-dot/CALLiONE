@@ -2,10 +2,10 @@
 
 <h1 align="center">🎮 CALLiONE</h1>
 <p align="center"><b>One PS5. One dashboard. Your games.</b><br>PLAY NO LIMIT · by SirenaGoloviy</p>
-<p align="center"><b>v2.0.4 · Tested on PS5 · English / Русский</b></p>
+<p align="center"><b>v2.0.5 · Tested on PS5 · English / Русский</b></p>
 
 <p align="center">
-<a href="https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.4">📥 Download</a> ·
+<a href="https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.5">📥 Download</a> ·
 <a href="https://grimmtroll2285-dot.github.io/CALLiONE/">🖥️ Web demo</a> ·
 <a href="#callione-ru">🇷🇺 Русская инструкция ↓</a>
 </p>
@@ -19,16 +19,15 @@ CALLiONE brings system FPKGs, Kraken homebrew, ShadowMount images and PS4 USB ga
 | [Telegram](https://t.me/wiwiwilka) | [GitHub](https://github.com/ImN3k1t) |
 | `2200 7009 4991 7206` | `2200 0406 4717 8417` |
 
-### 🆕 Current release · 2.0.4
+### 🆕 Current release · 2.0.5
 
-- **Kstuff NG 1.04 Beta** brings upstream startup and stability fixes.
-- **AMPR 0.5.2** includes open-file limit and Wolverine save fixes.
-- **Selected Kraken 0.4.4 changes** retry failed game preparation after 10 minutes.
-- **Built-in updates** show an amber button when a newer stable release is available and verify downloads with SHA-256.
+- **PS4Mount** now checks whether a game is actually running before blocking a mount. A tester confirmed the fix on PS5.
+- **L1 / R1** switches between dashboard sections; the interface shows a controller hint. This new shortcut still needs a PS5 check.
+- The bundle includes **Kstuff NG 1.05** and **AMPR 0.5.3**, plus adapted Kraken and ShadowMountPlus.
 
 ✅ **Tested on PS5.** The project owner confirms that the tested features work. Compatibility depends on firmware, game version and backport. Kstuff NG upstream declares firmware support for **1.00–13.60**.
 
-CALLiONE uses an adapted Kraken integration. Its 2.0.4 release includes selected fixes, with ShadowMountPlus 1.7beta12 and adapted PS4Mount 0.8.0. See the [release notes and build report](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.4) for the exact scope.
+CALLiONE uses an adapted Kraken integration, with ShadowMountPlus 1.7beta12 and adapted PS4Mount 0.8.0. See the [release notes and build report](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.5) for the exact scope.
 
 ### ⚡ What it does
 
@@ -54,11 +53,13 @@ Installation progress, storage tools, logs, per-game PlayGo settings and backpor
 <details>
 <summary><b>📖 Quick start</b></summary>
 
-1. Fully restart the PS5, run your usual jailbreak and send the CALLiONE-2.0.4.elf through Payload Manager. Do not run separate copies of kstuff, Kraken, ShadowMountPlus or PS4Mount alongside it.
+1. Fully restart the PS5, run your usual jailbreak and send the CALLiONE-2.0.5.elf through Payload Manager. Do not run separate copies of kstuff, Kraken, ShadowMountPlus or PS4Mount alongside it.
 2. Open the CALLiONE tile or `http://PS5-IP:8098/`.
 3. **Add games → Install to PS5:** select a compatible FPKG on USB or in `/data/pkg-install/`. The system chooses the destination; wait for installation to finish before disconnecting USB.
 4. **Copy to homebrew:** prepares the Kraken library separately from system installation. Its roots are `/data/homebrew/` and `homebrew/` on supported external drives. Images use ShadowMountPlus.
 5. **PS4 USB:** start PS4Mount from its page, select a game and press **Mount**. Close the game, then press **Unmount**. Do not use Rest Mode while PS4Mount is active.
+
+🎮 **Navigation:** press L1 / R1 to move between the main dashboard sections. The hint appears beside the tabs when the browser exposes a compatible gamepad.
 
 **FTP:** upload to `/data/pkg-install/`, which Kraken does not scan. Finish the transfer before installing; `.part` → `.pkg` is an optional way to mark completion.
 
@@ -116,14 +117,13 @@ Historical 1.x choices recommended by the project owner were 1.1.3 for 12.xx, wi
 <details>
 <summary><b>🇷🇺 Русский — описание, установка и папки · нажмите, чтобы раскрыть</b></summary>
 
-### 🆕 Актуальная версия · 2.0.4
+### 🆕 Актуальная версия · 2.0.5
 
-[📥 Скачать ELF, исходники и отчёт](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.4)
+[📥 Скачать ELF, исходники и отчёт](https://github.com/grimmtroll2285-dot/CALLiONE/releases/tag/v2.0.5)
 
-- **Kstuff NG 1.04 Beta** — исправления запуска и стабильности.
-- **AMPR 0.5.2** — исправления лимита открытых файлов и сохранений Wolverine.
-- **Отдельные исправления Kraken 0.4.4** — повтор неудачной подготовки игры через 10 минут.
-- **Обновления внутри интерфейса** — янтарная кнопка новой версии и проверка скачивания по SHA-256.
+- **PS4Mount** больше не принимает уже закрытую игру за запущенную. Исправление проверил тестер на PS5.
+- **L1 / R1** переключают основные разделы; подсказка видна рядом со вкладками. Эту новую функцию ещё нужно проверить на самой PS5.
+- В сборку входят **Kstuff NG 1.05** и **AMPR 0.5.3**, а также адаптированные Kraken и ShadowMountPlus.
 
 ✅ **Проверено на PS5.** По подтверждению владельца проекта, проверенные функции работают. Совместимость зависит от прошивки, версии игры и бэкпорта. Авторы Kstuff NG заявляют поддержку **1.00–13.60**.
 
@@ -146,11 +146,13 @@ Historical 1.x choices recommended by the project owner were 1.1.3 for 12.xx, wi
 
 ### 📖 Быстрый запуск
 
-1. Полностью перезагрузите PS5, выполните привычный jailbreak и запустите CALLiONE-2.0.4.elf через Payload Manager. Не запускайте отдельно kstuff, Kraken, ShadowMountPlus или PS4Mount поверх CALLiONE.
+1. Полностью перезагрузите PS5, выполните привычный jailbreak и запустите CALLiONE-2.0.5.elf через Payload Manager. Не запускайте отдельно kstuff, Kraken, ShadowMountPlus или PS4Mount поверх CALLiONE.
 2. Откройте плитку CALLiONE или `http://IP-PS5:8098/`.
 3. **Добавить игры → Установить в систему:** выберите совместимый FPKG на USB или в `/data/pkg-install/`. Место выбирает PS5. До завершения установки не отключайте накопитель.
 4. **Скопировать в homebrew** — отдельный от системной установки режим для Kraken. Он использует `/data/homebrew/` и `homebrew/` на поддерживаемых внешних дисках. Образы обслуживает ShadowMountPlus.
 5. **PS4 USB:** запустите PS4Mount на его странице, выберите игру и нажмите **«Монтировать»**. Закройте игру и нажмите **«Размонтировать»**. Пока PS4Mount активен, не включайте режим покоя.
+
+🎮 **Переключение разделов:** нажимайте L1 / R1. Подсказка появляется рядом со вкладками, если браузер видит совместимый геймпад.
 
 📂 **По FTP:** загружайте установочные PKG в `/data/pkg-install/` — Kraken эту папку не сканирует. Дождитесь полной передачи. При желании загружайте как `.part`, затем переименуйте в `.pkg`.
 
